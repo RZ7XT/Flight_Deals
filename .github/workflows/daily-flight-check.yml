@@ -43,7 +43,7 @@ jobs:
       # Upload logs as artifact (optional)
       - name: Upload logs
         if: always()
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: flight-deals-logs
           path: flight_deals.log
